@@ -1,73 +1,49 @@
 [
   {
-    "title": "default spirits",
-    "url": "https://callmeafriend.bandcamp.com/album/default-spirits",
-    "asset": "assets/default-spirits.jpg",
-    "id": "653714145",
-    "art_id": 77839723,
-    "iso": "2026-12-04",
-    "date": "DEC 04, 2026",
-    "about": "dedicated to true believers",
+    "title": "Preacher",
+    "url": "https://callmeafriend.bandcamp.com/album/preacher",
+    "asset": "assets/preacher.jpg",
+    "id": "41174565",
+    "art_id": 2381660930,
+    "iso": "2026-12-07",
+    "date": "DEC 07, 2026",
+    "about": "entire album arrives friday",
     "tracks": [
       {
-        "t": "Live Radio Broadcast [skit]",
-        "d": "0:16"
+        "t": "I'm A Preacher",
+        "d": "2:41"
       },
       {
-        "t": "Reality Beset Dreams",
-        "d": "1:55"
+        "t": "Love Revivalism",
+        "d": "2:40"
       },
       {
-        "t": "On and On, and On and On \"1331\"",
-        "d": "2:31"
+        "t": "By Night In Chile",
+        "d": "2:57"
       },
       {
-        "t": "Free Freestyle",
-        "d": "2:46"
+        "t": "Godsend",
+        "d": "2:38"
       },
       {
-        "t": "Saying No To Censorship [skit]",
-        "d": "0:25"
+        "t": "Take A Stand And Believe",
+        "d": "3:06"
+      },
+      {
+        "t": "Science Fiction Is No Longer Fiction",
+        "d": "2:43"
       },
       {
         "t": "Keep Your Head",
         "d": "3:12"
       },
       {
-        "t": "Lieutenant Uhura",
-        "d": "2:56"
+        "t": "Back To Atlantis After Death",
+        "d": "3:16"
       },
       {
-        "t": "Everything Is Out [skit]",
-        "d": "0:27"
-      },
-      {
-        "t": "You High As A Bitch Now \"The Ghetto System\"",
-        "d": "2:52"
-      },
-      {
-        "t": "I'll Have This Bumping In Your System All Night",
-        "d": "2:43"
-      },
-      {
-        "t": "Security [skit]",
-        "d": "0:50"
-      },
-      {
-        "t": "Gold Elixer",
-        "d": "3:06"
-      },
-      {
-        "t": "Reverend Nine \"Got No Time\"",
-        "d": "2:56"
-      },
-      {
-        "t": "To Conclude [skit]",
-        "d": "1:59"
-      },
-      {
-        "t": "Stealing For Heaven",
-        "d": "3:04"
+        "t": "Let There Be Light",
+        "d": "2:44"
       }
     ]
   },
