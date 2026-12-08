@@ -7,7 +7,7 @@
     "art_id": 2381660930,
     "iso": "2026-12-07",
     "date": "DEC 07, 2026",
-    "about": "entire album arrives friday",
+    "about": "\"I'm With You, Even Though You Don't Know\" \r\nDedicated To Connor Wood",
     "tracks": [
       {
         "t": "I'm A Preacher",
@@ -44,6 +44,22 @@
       {
         "t": "Let There Be Light",
         "d": "2:44"
+      },
+      {
+        "t": "Ellington's Eloquence",
+        "d": "3:43"
+      },
+      {
+        "t": "I'm With You, Even Though You Don't Know",
+        "d": "3:35"
+      },
+      {
+        "t": "Louis Armstrong's Wise Lessons",
+        "d": "3:43"
+      },
+      {
+        "t": "I'm A Preacher \"Vol. II\"",
+        "d": "3:14"
       }
     ]
   },
