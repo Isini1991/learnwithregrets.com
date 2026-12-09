@@ -4,17 +4,17 @@
     "url": "https://callmeafriend.bandcamp.com/album/automatic-static",
     "asset": "assets/automatic-static.jpg",
     "id": "1312207346",
-    "art_id": 1789944176,
+    "art_id": 1791250416,
     "iso": "2026-12-09",
     "date": "DEC 09, 2026",
-    "about": "full album arrives tonight\r\n\r\nDedicated To Adam Yauch",
+    "about": "Dedicated To Adam Yauch",
     "tracks": [
       {
-        "t": "Automatic",
-        "d": "3:34"
+        "t": "Opening Up [skit]",
+        "d": "2:30"
       },
       {
-        "t": "Spring Break \"An Eye For An Eye\"",
+        "t": "Gracious Lord",
         "d": "2:15"
       },
       {
@@ -22,20 +22,48 @@
         "d": "2:49"
       },
       {
-        "t": "The Moon Sets First",
-        "d": "2:28"
+        "t": "20's Harlem Swing Dance Boogie Jamboree [skit]",
+        "d": "1:23"
       },
       {
-        "t": "Timaeus and Critias Freestyle",
-        "d": "2:25"
+        "t": "Spring Break \"An Eye For An Eye\"",
+        "d": "2:15"
+      },
+      {
+        "t": "Automatic",
+        "d": "3:34"
       },
       {
         "t": "Insecurity",
         "d": "2:52"
       },
       {
-        "t": "The Golden Age Of Raphael and Michelangelo",
+        "t": "Interrupting A Drink With Some Friends [skit]",
+        "d": "4:48"
+      },
+      {
+        "t": "A Discussion Between Socrates and Plato",
         "d": "2:29"
+      },
+      {
+        "t": "Timaeus and Critias Freestyle",
+        "d": "2:25"
+      },
+      {
+        "t": "Saxophone Colossus [skit]",
+        "d": "0:55"
+      },
+      {
+        "t": "Last In Line At The Drugstore",
+        "d": "3:06"
+      },
+      {
+        "t": "The Moon Sets First",
+        "d": "2:28"
+      },
+      {
+        "t": "Miracles [outro]",
+        "d": "1:41"
       }
     ]
   },
