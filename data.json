@@ -1,5 +1,21 @@
 [
   {
+    "title": "\"Madame Bovary\"",
+    "url": "https://callmeafriend.bandcamp.com/track/madame-bovary",
+    "asset": "assets/madame-bovary.jpg",
+    "id": "4098371765",
+    "art_id": 523851751,
+    "iso": "2026-12-11",
+    "date": "DEC 11, 2026",
+    "about": "New Concept Album Arriving Tomorrow at Midnight: The Album Is Called \"fifth-demenisonal wave feminism\" The Track Is called \"Madame Bovary.\" Cheers",
+    "tracks": [
+      {
+        "t": "\"Madame Bovary\"",
+        "d": "3:17"
+      }
+    ]
+  },
+  {
     "title": "Attention Getters III: Matthew 13:49–50 \"Loyalty WIthout Flinching\"",
     "url": "https://callmeafriend.bandcamp.com/album/attention-getters-iii-matthew-13-49-50-loyalty-without-flinching",
     "asset": "assets/attention-getters-iii-matthew-13-49-50-loyalty-without-flinching.jpg",
@@ -7,7 +23,7 @@
     "art_id": 4143923379,
     "iso": "2026-12-10",
     "date": "DEC 10, 2026",
-    "about": "full album will arrive tonight",
+    "about": null,
     "tracks": [
       {
         "t": "Chill and Creativity *10 [skit]",
@@ -18,8 +34,8 @@
         "d": "2:17"
       },
       {
-        "t": "Four Left Clover *4",
-        "d": "3:53"
+        "t": "Direction *8",
+        "d": "3:05"
       },
       {
         "t": "Moonshot *2",
@@ -30,12 +46,16 @@
         "d": "1:40"
       },
       {
-        "t": "Direction *8",
-        "d": "3:05"
+        "t": "Four Left Clover *4",
+        "d": "3:53"
       },
       {
         "t": "Survival *3",
         "d": "2:21"
+      },
+      {
+        "t": "Social Security *9",
+        "d": "2:49"
       },
       {
         "t": "To Be, Just Be *5",
@@ -48,10 +68,6 @@
       {
         "t": "Adam's Boutique *2",
         "d": "4:22"
-      },
-      {
-        "t": "Social Security *9",
-        "d": "2:49"
       },
       {
         "t": "Soulmate *10",
