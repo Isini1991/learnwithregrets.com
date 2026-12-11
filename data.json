@@ -1,8 +1,68 @@
 [
   {
-    "title": "Automatic Static",
-    "url": "https://callmeafriend.bandcamp.com/album/automatic-static",
-    "asset": "assets/automatic-static.jpg",
+    "title": "Attention Getters III: Matthew 13:49–50 \"Loyalty WIthout Flinching\"",
+    "url": "https://callmeafriend.bandcamp.com/album/attention-getters-iii-matthew-13-49-50-loyalty-without-flinching",
+    "asset": "assets/attention-getters-iii-matthew-13-49-50-loyalty-without-flinching.jpg",
+    "id": "954087741",
+    "art_id": 4143923379,
+    "iso": "2026-12-10",
+    "date": "DEC 10, 2026",
+    "about": "full album will arrive tonight",
+    "tracks": [
+      {
+        "t": "Chill and Creativity *10 [skit]",
+        "d": "0:20"
+      },
+      {
+        "t": "Loyalty *1",
+        "d": "2:17"
+      },
+      {
+        "t": "Four Left Clover *4",
+        "d": "3:53"
+      },
+      {
+        "t": "Moonshot *2",
+        "d": "2:53"
+      },
+      {
+        "t": "Lisa and I's Perspective *9 [skit]",
+        "d": "1:40"
+      },
+      {
+        "t": "Direction *8",
+        "d": "3:05"
+      },
+      {
+        "t": "Survival *3",
+        "d": "2:21"
+      },
+      {
+        "t": "To Be, Just Be *5",
+        "d": "6:53"
+      },
+      {
+        "t": "Fan *11 [skit]",
+        "d": "0:25"
+      },
+      {
+        "t": "Adam's Boutique *2",
+        "d": "4:22"
+      },
+      {
+        "t": "Social Security *9",
+        "d": "2:49"
+      },
+      {
+        "t": "Soulmate *10",
+        "d": "2:55"
+      }
+    ]
+  },
+  {
+    "title": "Attention Getters II: Automatic Static \"Lucid Dreaming\"",
+    "url": "https://callmeafriend.bandcamp.com/album/attention-getters-ii-automatic-static-lucid-dreaming",
+    "asset": "assets/attention-getters-ii-automatic-static-lucid-dreaming.jpg",
     "id": "1312207346",
     "art_id": 1791250416,
     "iso": "2026-12-09",
@@ -18,16 +78,12 @@
         "d": "2:15"
       },
       {
-        "t": "Lenses With Forensic and Astrophysics",
-        "d": "2:49"
+        "t": "Spring Break \"An Eye For An Eye\"",
+        "d": "2:15"
       },
       {
         "t": "20's Harlem Swing Dance Boogie Jamboree [skit]",
         "d": "1:23"
-      },
-      {
-        "t": "Spring Break \"An Eye For An Eye\"",
-        "d": "2:15"
       },
       {
         "t": "Automatic",
@@ -42,20 +98,24 @@
         "d": "4:48"
       },
       {
-        "t": "A Discussion Between Socrates and Plato",
+        "t": "The Republic Discussion Between Socrates and Plato",
         "d": "2:29"
       },
       {
-        "t": "Timaeus and Critias Freestyle",
-        "d": "2:25"
+        "t": "Lenses With Forensic and Astrophysics",
+        "d": "2:49"
       },
       {
         "t": "Saxophone Colossus [skit]",
         "d": "0:55"
       },
       {
-        "t": "Last In Line At The Drugstore",
+        "t": "Last In Line At The Drugstore, Last In Line At The Parlor, Last In Line At The Grocery Store... \"Just Another Bad Choice\"",
         "d": "3:06"
+      },
+      {
+        "t": "Timaeus and Critias Freestyle",
+        "d": "2:25"
       },
       {
         "t": "The Moon Sets First",
@@ -68,9 +128,9 @@
     ]
   },
   {
-    "title": "Preacher",
-    "url": "https://callmeafriend.bandcamp.com/album/preacher",
-    "asset": "assets/preacher.jpg",
+    "title": "Attention Getters I: Preacher",
+    "url": "https://callmeafriend.bandcamp.com/album/attention-getters-i-preacher",
+    "asset": "assets/attention-getters-i-preacher.jpg",
     "id": "41174565",
     "art_id": 2381660930,
     "iso": "2026-12-07",

@@ -1,6 +1,12 @@
 {
-  "timestamp": "2026-12-10T07:35:35.271377+00:00",
-  "total_releases": 22,
-  "latest_album": "Automatic Static",
-  "changes": []
+  "timestamp": "2026-12-11T01:29:53.178793+00:00",
+  "total_releases": 23,
+  "latest_album": "Attention Getters III: Matthew 13:49\u201350 \"Loyalty WIthout Flinching\"",
+  "changes": [
+    "NEW ALBUM: Attention Getters III: Matthew 13:49\u201350 \"Loyalty WIthout Flinching\" (https://callmeafriend.bandcamp.com/album/attention-getters-iii-matthew-13-49-50-loyalty-without-flinching)",
+    "NEW ALBUM: Attention Getters II: Automatic Static \"Lucid Dreaming\" (https://callmeafriend.bandcamp.com/album/attention-getters-ii-automatic-static-lucid-dreaming)",
+    "NEW ALBUM: Attention Getters I: Preacher (https://callmeafriend.bandcamp.com/album/attention-getters-i-preacher)",
+    "REMOVED ALBUMS FROM BANDCAMP: Automatic Static, Preacher",
+    "CATALOG ORDER/COUNT CHANGED: 22 -> 23 albums"
+  ]
 }
