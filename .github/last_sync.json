@@ -1,11 +1,10 @@
 {
-  "timestamp": "2026-12-11T18:03:51.505540+00:00",
+  "timestamp": "2026-12-12T09:28:18.037690+00:00",
   "total_releases": 24,
-  "latest_album": "\"Madame Bovary\"",
+  "latest_album": "fifth-dimensional wave feminism",
   "changes": [
-    "NEW ALBUM: \"Madame Bovary\" (https://callmeafriend.bandcamp.com/track/madame-bovary)",
-    "UPDATED TRACKLIST for Attention Getters III: Matthew 13:49\u201350 \"Loyalty WIthout Flinching\": 12 -> 12 tracks",
-    "UPDATED ABOUT for Attention Getters III: Matthew 13:49\u201350 \"Loyalty WIthout Flinching\"",
-    "CATALOG ORDER/COUNT CHANGED: 23 -> 24 albums"
+    "NEW ALBUM: fifth-dimensional wave feminism (https://callmeafriend.bandcamp.com/album/fifth-dimensional-wave-feminism)",
+    "REMOVED ALBUMS FROM BANDCAMP: \"Madame Bovary\"",
+    "CATALOG ORDER/COUNT CHANGED: 24 -> 24 albums"
   ]
 }

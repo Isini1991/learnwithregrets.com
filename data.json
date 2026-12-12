@@ -1,17 +1,61 @@
 [
   {
-    "title": "\"Madame Bovary\"",
-    "url": "https://callmeafriend.bandcamp.com/track/madame-bovary",
-    "asset": "assets/madame-bovary.jpg",
-    "id": "4098371765",
-    "art_id": 523851751,
+    "title": "fifth-dimensional wave feminism",
+    "url": "https://callmeafriend.bandcamp.com/album/fifth-dimensional-wave-feminism",
+    "asset": "assets/fifth-dimensional-wave-feminism.jpg",
+    "id": "1986475292",
+    "art_id": 1135121197,
     "iso": "2026-12-11",
     "date": "DEC 11, 2026",
-    "about": "New Concept Album Arriving Tomorrow at Midnight: The Album Is Called \"fifth-demenisonal wave feminism\" The Track Is called \"Madame Bovary.\" Cheers",
+    "about": null,
     "tracks": [
       {
-        "t": "\"Madame Bovary\"",
-        "d": "3:17"
+        "t": "Self Vs Other [intro]",
+        "d": "1:07"
+      },
+      {
+        "t": "Waiting For Godot",
+        "d": "3:18"
+      },
+      {
+        "t": "Letters From Simone",
+        "d": "2:44"
+      },
+      {
+        "t": "Sylvia Plath's\"Lady Lazarus\"",
+        "d": "2:07"
+      },
+      {
+        "t": "Tulips Over Roses [skit]",
+        "d": "4:47"
+      },
+      {
+        "t": "Gabriel's Fallen Angel In Southeast Asia",
+        "d": "3:56"
+      },
+      {
+        "t": "The Fifth Dimensional Wave",
+        "d": "2:35"
+      },
+      {
+        "t": "Do You Miss My All-Time Lows [Combat Baby Remix by Metric]",
+        "d": "3:25"
+      },
+      {
+        "t": "Author and Reader [skit]",
+        "d": "2:24"
+      },
+      {
+        "t": "Aura Heat Seeking Freestyle",
+        "d": "1:57"
+      },
+      {
+        "t": "Distant Calling",
+        "d": "3:20"
+      },
+      {
+        "t": "See You In My Slumber [outro]",
+        "d": "1:04"
       }
     ]
   },
