@@ -1,6 +1,11 @@
 {
-  "timestamp": "2026-12-16T13:28:49.683068+00:00",
-  "total_releases": 25,
-  "latest_album": "Endearment",
-  "changes": []
+  "timestamp": "2026-12-16T22:10:34.201851+00:00",
+  "total_releases": 26,
+  "latest_album": "Dear Soulmate II: Dedicated To The One Eye Love",
+  "changes": [
+    "NEW ALBUM: Dear Soulmate II: Dedicated To The One Eye Love (https://callmeafriend.bandcamp.com/album/dear-soulmate-ii-dedicated-to-the-one-eye-love)",
+    "NEW ALBUM: Dear Soulmate I: Endearment (https://callmeafriend.bandcamp.com/album/dear-soulmate-i-endearment)",
+    "REMOVED ALBUMS FROM BANDCAMP: Endearment",
+    "CATALOG ORDER/COUNT CHANGED: 25 -> 26 albums"
+  ]
 }
