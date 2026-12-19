@@ -1,8 +1,68 @@
 [
   {
-    "title": "Dear Soulmate, Yours Truly... III: Deja View",
-    "url": "https://callmeafriend.bandcamp.com/album/dear-soulmate-yours-truly-iii-deja-view",
-    "asset": "assets/dear-soulmate-yours-truly-iii-deja-view.jpg",
+    "title": "Dear Soulmate, Yours Truly... III: Deja View Part II",
+    "url": "https://callmeafriend.bandcamp.com/album/dear-soulmate-yours-truly-iii-deja-view-part-ii",
+    "asset": "assets/dear-soulmate-yours-truly-iii-deja-view-part-ii.jpg",
+    "id": "2232456651",
+    "art_id": 6592801,
+    "iso": "2026-12-19",
+    "date": "DEC 19, 2026",
+    "about": null,
+    "tracks": [
+      {
+        "t": "Time Won't Stop For No One",
+        "d": "2:44"
+      },
+      {
+        "t": "You Wish You Were My High Priestess",
+        "d": "1:23"
+      },
+      {
+        "t": "The Grass Is Greener On My Side",
+        "d": "4:12"
+      },
+      {
+        "t": "A Nation Under God",
+        "d": "2:18"
+      },
+      {
+        "t": "Stuck Around For You",
+        "d": "3:19"
+      },
+      {
+        "t": "Love With Emptiness",
+        "d": "3:28"
+      },
+      {
+        "t": "The Lyrical Flow",
+        "d": "3:00"
+      },
+      {
+        "t": "Globetrotter Freestyle",
+        "d": "3:05"
+      },
+      {
+        "t": "Starry Night",
+        "d": "2:15"
+      },
+      {
+        "t": "No Longer Accepting Demos or Apologies",
+        "d": "2:55"
+      },
+      {
+        "t": "Another Look In The Iris",
+        "d": "2:23"
+      },
+      {
+        "t": "An Offer You Can't Refuse [outro]",
+        "d": "0:45"
+      }
+    ]
+  },
+  {
+    "title": "Dear Soulmate, Yours Truly... III: Deja View Part I",
+    "url": "https://callmeafriend.bandcamp.com/album/dear-soulmate-yours-truly-iii-deja-view-part-i",
+    "asset": "assets/dear-soulmate-yours-truly-iii-deja-view-part-i.jpg",
     "id": "147610123",
     "art_id": 2064382972,
     "iso": "2026-12-18",
@@ -15,7 +75,7 @@
       },
       {
         "t": "Reopen To This?.. Freestyle",
-        "d": "4:26"
+        "d": "3:37"
       },
       {
         "t": "You're Just Another Apple Falling From Your Tree",
@@ -62,60 +122,8 @@
         "d": "3:13"
       },
       {
-        "t": "Resurrected Drunkard [skit]",
+        "t": "Resurrected Drunkard [intermission skit]",
         "d": "2:07"
-      },
-      {
-        "t": "Time Won't Stop For No One",
-        "d": "2:44"
-      },
-      {
-        "t": "Could've Been My High Priestess [intermission]",
-        "d": "1:23"
-      },
-      {
-        "t": "The Grass Is Greener On My Side",
-        "d": "4:12"
-      },
-      {
-        "t": "One Nation Under God",
-        "d": "2:18"
-      },
-      {
-        "t": "Stuck Around For You",
-        "d": "3:19"
-      },
-      {
-        "t": "Emptied Love",
-        "d": "3:28"
-      },
-      {
-        "t": "Lyrical Flow",
-        "d": "3:00"
-      },
-      {
-        "t": "Globetrotters Freestyle",
-        "d": "3:05"
-      },
-      {
-        "t": "Starry Night",
-        "d": "2:15"
-      },
-      {
-        "t": "Shy And Softly Spoken",
-        "d": "3:56"
-      },
-      {
-        "t": "No Apologies",
-        "d": "2:55"
-      },
-      {
-        "t": "An Offer You Can't Refuse [outro]",
-        "d": "0:45"
-      },
-      {
-        "t": "Another Look In The Iris",
-        "d": "2:23"
       }
     ]
   },

@@ -1,8 +1,11 @@
 {
-  "timestamp": "2026-12-19T18:21:02.185178+00:00",
-  "total_releases": 26,
-  "latest_album": "Dear Soulmate, Yours Truly... III: Deja View",
+  "timestamp": "2026-12-19T22:58:34.183663+00:00",
+  "total_releases": 27,
+  "latest_album": "Dear Soulmate, Yours Truly... III: Deja View Part II",
   "changes": [
-    "UPDATED TRACKLIST for Dear Soulmate, Yours Truly... III: Deja View: 10 -> 27 tracks"
+    "NEW ALBUM: Dear Soulmate, Yours Truly... III: Deja View Part II (https://callmeafriend.bandcamp.com/album/dear-soulmate-yours-truly-iii-deja-view-part-ii)",
+    "NEW ALBUM: Dear Soulmate, Yours Truly... III: Deja View Part I (https://callmeafriend.bandcamp.com/album/dear-soulmate-yours-truly-iii-deja-view-part-i)",
+    "REMOVED ALBUMS FROM BANDCAMP: Dear Soulmate, Yours Truly... III: Deja View",
+    "CATALOG ORDER/COUNT CHANGED: 26 -> 27 albums"
   ]
 }
