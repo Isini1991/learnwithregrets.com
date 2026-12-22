@@ -1,9 +1,12 @@
 {
-  "timestamp": "2026-12-22T08:47:25.643725+00:00",
+  "timestamp": "2026-12-22T17:31:25.345811+00:00",
   "total_releases": 27,
   "latest_album": "Shangri-La",
   "changes": [
-    "UPDATED TRACKLIST for Shangri-La: 7 -> 10 tracks",
-    "UPDATED ABOUT for Shangri-La"
+    "UPDATED COVER: Shangri-La",
+    "UPDATED ABOUT for Shangri-La",
+    "NEW ALBUM: Automatic Static \"Lucid Dreaming\" (https://callmeafriend.bandcamp.com/album/automatic-static-lucid-dreaming)",
+    "REMOVED ALBUMS FROM BANDCAMP: Attention Getters II: Automatic Static \"Lucid Dreaming\"",
+    "CATALOG ORDER/COUNT CHANGED: 27 -> 27 albums"
   ]
 }
