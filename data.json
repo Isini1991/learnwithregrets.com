@@ -7,12 +7,8 @@
     "art_id": 4074664937,
     "iso": "2026-12-21",
     "date": "DEC 21, 2026",
-    "about": "entire album arrives tomorrow at midnight with special guest",
+    "about": "Dedicated To Samuel Fuller, Jean-Luc Godard, and Kenji Mizoguchi",
     "tracks": [
-      {
-        "t": "God Is In The Rain [intro]",
-        "d": "1:29"
-      },
       {
         "t": "Bourbon Street",
         "d": "2:33"
@@ -26,7 +22,7 @@
         "d": "3:22"
       },
       {
-        "t": "All Feelings Aside, I'm Still Hurt In Some Way",
+        "t": "All Feelings Aside",
         "d": "2:53"
       },
       {
@@ -36,6 +32,22 @@
       {
         "t": "Set To Live Back On Ganymede",
         "d": "5:17"
+      },
+      {
+        "t": "Punching The Clock",
+        "d": "4:29"
+      },
+      {
+        "t": "Lost In Translation",
+        "d": "3:38"
+      },
+      {
+        "t": "Response To Love Letters",
+        "d": "2:38"
+      },
+      {
+        "t": "Last Call",
+        "d": "2:51"
       }
     ]
   },

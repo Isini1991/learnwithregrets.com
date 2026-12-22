@@ -1,11 +1,9 @@
 {
-  "timestamp": "2026-12-22T02:06:07.255513+00:00",
+  "timestamp": "2026-12-22T08:47:25.643725+00:00",
   "total_releases": 27,
   "latest_album": "Shangri-La",
   "changes": [
-    "NEW ALBUM: Shangri-La (https://callmeafriend.bandcamp.com/album/shangri-la)",
-    "NEW ALBUM: Dear Soulmate, Yours Truly... III: Deja View (https://callmeafriend.bandcamp.com/album/dear-soulmate-yours-truly-iii-deja-view)",
-    "REMOVED ALBUMS FROM BANDCAMP: Dear Soulmate, Yours Truly... III: Deja View Part I, Dear Soulmate, Yours Truly... III: Deja View Part II",
-    "CATALOG ORDER/COUNT CHANGED: 27 -> 27 albums"
+    "UPDATED TRACKLIST for Shangri-La: 7 -> 10 tracks",
+    "UPDATED ABOUT for Shangri-La"
   ]
 }
