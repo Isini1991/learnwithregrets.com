@@ -4,15 +4,11 @@
     "url": "https://callmeafriend.bandcamp.com/album/shangri-la",
     "asset": "assets/shangri-la.jpg",
     "id": "4043990504",
-    "art_id": 709972760,
+    "art_id": 3450976321,
     "iso": "2026-12-21",
     "date": "DEC 21, 2026",
     "about": "Dedicated To Bailey Moon",
     "tracks": [
-      {
-        "t": "How I Got The Name [intro]",
-        "d": "1:00"
-      },
       {
         "t": "Bourbon Street",
         "d": "2:33"
@@ -68,10 +64,6 @@
       {
         "t": "That Blue Eye Life",
         "d": "3:00"
-      },
-      {
-        "t": "An Offer You Can't Refuse [outro]",
-        "d": "0:45"
       }
     ]
   },
@@ -372,9 +364,9 @@
     ]
   },
   {
-    "title": "Attention Getters: Preacher",
-    "url": "https://callmeafriend.bandcamp.com/album/attention-getters-preacher",
-    "asset": "assets/attention-getters-preacher.jpg",
+    "title": "Preacher",
+    "url": "https://callmeafriend.bandcamp.com/album/preacher",
+    "asset": "assets/preacher.jpg",
     "id": "41174565",
     "art_id": 2381660930,
     "iso": "2026-12-07",
@@ -1568,58 +1560,6 @@
       {
         "t": "Pray",
         "d": "4:48"
-      }
-    ]
-  },
-  {
-    "title": "Nonfiction",
-    "url": "https://callmeafriend.bandcamp.com/album/nonfiction",
-    "asset": "assets/nonfiction.jpg",
-    "id": "1341020394",
-    "art_id": 1587744259,
-    "iso": "2023-03-14",
-    "date": "MAR 14, 2023",
-    "about": "sung by adam leach\r\nsongs written by adam leach\r\nall instruments played by adam leach\r\nall lyrics by adam leach\r\nproduced by adam leach\r\nmixed and mastered by adam leach",
-    "tracks": [
-      {
-        "t": "I Just Want To Live, Like Winona Ryder",
-        "d": "3:44"
-      },
-      {
-        "t": "High Tide",
-        "d": "4:16"
-      },
-      {
-        "t": "I Dream To Heal Your Wounds",
-        "d": "4:48"
-      },
-      {
-        "t": "When You're In Spirit",
-        "d": "4:00"
-      },
-      {
-        "t": "Weak From Fasting",
-        "d": "3:21"
-      },
-      {
-        "t": "Rip Curl",
-        "d": "4:32"
-      },
-      {
-        "t": "Drive On I-95",
-        "d": "5:20"
-      },
-      {
-        "t": "Death To The Radio Transmission",
-        "d": "3:48"
-      },
-      {
-        "t": "Just Perfect",
-        "d": "3:12"
-      },
-      {
-        "t": "Rimbaud",
-        "d": "5:21"
       }
     ]
   },
