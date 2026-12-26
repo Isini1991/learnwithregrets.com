@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-26T12:53:33.882673+00:00",
+  "timestamp": "2026-12-26T18:49:18.697369+00:00",
   "total_releases": 27,
   "latest_album": "Shangri-La",
-  "changes": []
+  "changes": [
+    "NEW ALBUM: Deja View (https://callmeafriend.bandcamp.com/album/deja-view)",
+    "NEW ALBUM: Dedicated To The One Eye Love (https://callmeafriend.bandcamp.com/album/dedicated-to-the-one-eye-love)",
+    "NEW ALBUM: Endearment (https://callmeafriend.bandcamp.com/album/endearment)",
+    "UPDATED COVER: Automatic Static \"Lucid Dreaming\"",
+    "REMOVED ALBUMS FROM BANDCAMP: Dear Soulmate, Yours Truly... II: Dedicated To The One Eye Love, Dear Soulmate, Yours Truly... I: Endearment, Dear Soulmate, Yours Truly... III: Deja View",
+    "CATALOG ORDER/COUNT CHANGED: 27 -> 27 albums"
+  ]
 }
