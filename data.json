@@ -18,8 +18,16 @@
         "d": "2:32"
       },
       {
+        "t": "Set To Live Back On Ganymede",
+        "d": "5:17"
+      },
+      {
         "t": "Callisto",
         "d": "4:36"
+      },
+      {
+        "t": "Punching The Clock",
+        "d": "4:29"
       },
       {
         "t": "Only Fallen Angels Can Recieve",
@@ -28,6 +36,10 @@
       {
         "t": "Equality [skit]",
         "d": "1:36"
+      },
+      {
+        "t": "Harmonious Peace With Saturn's Titan",
+        "d": "3:22"
       },
       {
         "t": "Haitian Fight Song",
@@ -42,6 +54,10 @@
         "d": "3:30"
       },
       {
+        "t": "Just Right, Just Life",
+        "d": "2:26"
+      },
+      {
         "t": "Spark The Philly",
         "d": "3:16"
       },
@@ -50,8 +66,16 @@
         "d": "0:31"
       },
       {
+        "t": "Lost In Translation",
+        "d": "3:38"
+      },
+      {
         "t": "Nothing Worse \"Than Seeing You\"",
         "d": "3:20"
+      },
+      {
+        "t": "Daydreaming/When It's Fin [live]",
+        "d": "6:15"
       },
       {
         "t": "Call Me James Dean, Not Little Bastard",
@@ -62,75 +86,19 @@
         "d": "2:38"
       },
       {
-        "t": "Pass The Bone [outro]",
-        "d": "2:01"
-      }
-    ]
-  },
-  {
-    "title": "Shangri-La",
-    "url": "https://callmeafriend.bandcamp.com/album/shangri-la",
-    "asset": "assets/shangri-la.jpg",
-    "id": "4043990504",
-    "art_id": 3450976321,
-    "iso": "2026-12-21",
-    "date": "DEC 21, 2026",
-    "about": "Dedicated To Bailey Moon",
-    "tracks": [
-      {
         "t": "Bourbon Street",
         "d": "2:33"
       },
       {
-        "t": "Thee Blues",
-        "d": "3:12"
-      },
-      {
-        "t": "Harmonious Peace With Saturn's Titan",
-        "d": "3:22"
-      },
-      {
-        "t": "All Feelings Aside",
-        "d": "2:53"
-      },
-      {
-        "t": "Just Right, Just Life",
-        "d": "2:26"
-      },
-      {
-        "t": "Set To Live Back On Ganymede",
-        "d": "5:17"
-      },
-      {
-        "t": "Punching The Clock",
-        "d": "4:29"
-      },
-      {
-        "t": "Lost In Translation",
-        "d": "3:38"
-      },
-      {
-        "t": "Response To Love Letters",
-        "d": "2:38"
+        "t": "Pass The Bone [outro]",
+        "d": "2:01"
       },
       {
         "t": "Last Call",
         "d": "2:51"
       },
       {
-        "t": "Daydreaming//When It's Fin [live]",
-        "d": "6:15"
-      },
-      {
-        "t": "ultra-violet",
-        "d": "3:13"
-      },
-      {
-        "t": "Donald Byrd A New Perspective; Bands & Voices Redux",
-        "d": "2:38"
-      },
-      {
-        "t": "That Blue Eye Life",
+        "t": "Blue Eye Life",
         "d": "3:00"
       }
     ]
