@@ -221,44 +221,85 @@ def update_index_html(catalog):
     html = re.sub(r'\d+ RECORDS\. KEEP DIGGING\.', f'{total} RECORDS. KEEP DIGGING.', html)
     html = re.sub(r'The record shelf<span> \(\d+\)</span>', f'The record shelf<span> ({total})</span>', html)
 
+    # Titles and descriptions can contain quotes, angle brackets or
+    # backslashes (e.g. Chronicles XII ... "past and prelude"). Escape
+    # everything that lands in the HTML, anchor the patterns on the
+    # surrounding markup instead of [^"]* (which a quoted title breaks,
+    # freezing the landing artwork on that album forever), and use
+    # function replacements so backslashes in a title are never read
+    # as group references.
+    title_attr = html_lib.escape(latest_title, quote=True)
+    upper_text = html_lib.escape(latest_upper, quote=True)
+    asset_attr = html_lib.escape(latest_asset, quote=True)
+    url_attr = html_lib.escape(latest_url, quote=True)
+
     # 2. Hero front sleeve
-    pattern_sleeve = r'(<button class="front-sleeve" data-album="0" aria-label=")[^"]*("><span class="sleeve-bar mono"><span>BOY / )[^<]*(</span><span>SIDE A ↗</span></span><img src=")[^"]*(" alt=")[^"]*(")'
-    repl_sleeve = rf'\g<1>Open {latest_title} in the listening room\g<2>{latest_upper}\g<3>{latest_asset}\g<4>{latest_title} album cover\g<5>'
-    html = re.sub(pattern_sleeve, repl_sleeve, html)
+    pattern_sleeve = (
+        r'(<button class="front-sleeve" data-album="0" aria-label=").*?'
+        r'("><span class="sleeve-bar mono"><span>BOY / ).*?'
+        r'(</span><span>SIDE A ↗</span></span><img src=").*?'
+        r'(" alt=").*?'
+        r'(" width="500" height="500">)'
+    )
+    html = re.sub(
+        pattern_sleeve,
+        lambda m: (
+            f'{m.group(1)}Open {title_attr} in the listening room{m.group(2)}'
+            f'{upper_text}{m.group(3)}{asset_attr}{m.group(4)}'
+            f'{title_attr} album cover{m.group(5)}'
+        ),
+        html,
+        flags=re.DOTALL
+    )
 
     # 3. Listening room art
-    pattern_art = r'(<div class="feature-art"><img src=")[^"]*(" alt=")[^"]*(" width="500" height="500" loading="lazy"><span class="art-label mono">BOY — )[^<]*(</span></div>)'
-    repl_art = rf'\g<1>{latest_asset}\g<2>{latest_title}\g<3>{latest_upper}\g<4>'
-    html = re.sub(pattern_art, repl_art, html)
+    pattern_art = (
+        r'(<div class="feature-art"><img src=").*?'
+        r'(" alt=").*?'
+        r'(" width="500" height="500" loading="lazy">'
+        r'<span class="art-label mono">BOY — ).*?'
+        r'(</span></div>)'
+    )
+    html = re.sub(
+        pattern_art,
+        lambda m: (
+            f'{m.group(1)}{asset_attr}{m.group(2)}{title_attr}'
+            f'{m.group(3)}{upper_text}{m.group(4)}'
+        ),
+        html,
+        flags=re.DOTALL
+    )
 
     # 4. Listening room title
-    words = latest_title.split()
+    words = [html_lib.escape(w, quote=True) for w in latest_title.split()]
     if len(words) == 1:
         h2_title = f'<em>{words[0]}.</em>'
     elif len(words) == 2:
         h2_title = f'{words[0]}<br><em>{words[1]}.</em>'
     else:
-        h2_title = f"{words[0]} {' '.join(words[1:-1])}<br><em>{words[-1]}.</em>" if len(words) > 2 else f"{words[0]}<br><em>{words[1]}.</em>"
+        h2_title = f"{words[0]} {' '.join(words[1:-1])}<br><em>{words[-1]}.</em>"
 
     html = re.sub(
         r'(<div class="feature-copy"><span class="eyebrow">START HERE</span><h2>).*?(</h2>)',
-        rf'\g<1>{h2_title}\g<2>',
+        lambda m: f'{m.group(1)}{h2_title}{m.group(2)}',
         html,
         flags=re.DOTALL
     )
 
     # 5. Listening room description
-    clean_about = ' '.join(latest_about.split())
+    clean_about = html_lib.escape(' '.join(latest_about.split()), quote=True)
     html = re.sub(
         r'(<p class="feature-description">).*?(</p>)',
-        rf'\g<1>{clean_about}\g<2>',
-        html
+        lambda m: f'{m.group(1)}{clean_about}{m.group(2)}',
+        html,
+        flags=re.DOTALL
     )
 
-    # 6. Bandcamp support link
+    # 6. Bandcamp support link (the latest release may be a single
+    # track, so accept /track/ URLs as well as /album/ ones)
     html = re.sub(
-        r'<a href="https://callmeafriend\.bandcamp\.com/album/[^"]*" target="_blank" rel="noopener">Support on Bandcamp ↗</a>',
-        f'<a href="{latest_url}" target="_blank" rel="noopener">Support on Bandcamp ↗</a>',
+        r'<a href="https://callmeafriend\.bandcamp\.com/(?:album|track)/[^"]*" target="_blank" rel="noopener">Support on Bandcamp ↗</a>',
+        lambda m: f'<a href="{url_attr}" target="_blank" rel="noopener">Support on Bandcamp ↗</a>',
         html
     )
 
@@ -393,12 +434,25 @@ def main():
                 entry['title'] = details['title']
                 changes_made.append(f"UPDATED TITLE: {existing.get('title')} -> {details['title']}")
 
+            # Check release-date changes (the landing page shows the
+            # newest release, so a corrected date must be picked up)
+            if details.get('iso') and details['iso'] != existing.get('iso'):
+                entry['iso'] = details['iso']
+                entry['date'] = details['date']
+                changes_made.append(f"UPDATED DATE for {entry['title']}: {existing.get('iso')} -> {details['iso']}")
+
             updated_catalog.append(entry)
         else:
             # Existing release, no changes needed
             if art_id and not existing.get('art_id'):
                 existing['art_id'] = art_id
             updated_catalog.append(existing)
+
+    # The landing page always shows catalog[0], so guarantee it is the
+    # newest release by date instead of trusting the order of the
+    # Bandcamp music grid (which the artist can rearrange). The sort is
+    # stable, so releases sharing a date keep their Bandcamp order.
+    updated_catalog.sort(key=lambda x: x.get('iso') or '', reverse=True)
 
     # Check for removed albums or reordering
     old_titles = [x.get('title') for x in existing_catalog]

@@ -1,6 +1,44 @@
 const $ = (s) => document.querySelector(s);
 const CAT = window.CATALOG;
 
+/* ---------- landing always shows the latest release ---------- */
+/* catalog[0] is the newest Bandcamp release (the sync keeps it sorted
+   by release date). Point the hero sleeve and the listening room at it
+   on load, so the landing stays correct even if the static HTML in
+   index.html is stale. */
+(function syncLandingToLatest() {
+  const latest = CAT && CAT[0];
+  if (!latest) return;
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g,
+    (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const front = $('.front-sleeve');
+  if (front) {
+    front.dataset.album = '0';
+    front.setAttribute('aria-label', 'Open ' + latest.title + ' in the listening room');
+    const img = front.querySelector('img');
+    if (img) { img.src = latest.asset; img.alt = latest.title + ' cover'; }
+    const bar = front.querySelector('.sleeve-bar span');
+    if (bar) bar.textContent = 'BOY / ' + latest.title.toUpperCase();
+  }
+  const featureImg = $('.feature-art img');
+  if (featureImg) { featureImg.src = latest.asset; featureImg.alt = latest.title; }
+  const artLabel = $('.art-label');
+  if (artLabel) artLabel.textContent = 'BOY — ' + latest.title.toUpperCase();
+  const words = latest.title.split(/\s+/).filter(Boolean);
+  const h2 = $('.feature-copy h2');
+  if (h2 && words.length) {
+    h2.innerHTML = words.length === 1
+      ? `<em>${esc(words[0])}.</em>`
+      : words.length === 2
+        ? `${esc(words[0])}<br><em>${esc(words[1])}.</em>`
+        : `${esc(words[0])} ${words.slice(1, -1).map(esc).join(' ')}<br><em>${esc(words[words.length - 1])}.</em>`;
+  }
+  const desc = $('.feature-description');
+  if (desc && latest.about) desc.textContent = latest.about.replace(/\s+/g, ' ').trim();
+  const support = $('.feature-actions a');
+  if (support && latest.url) support.href = latest.url;
+})();
+
 /* ---------- hero sleeve shuffle ---------- */
 const shuffleButton = $('#shuffle-records');
 const heroFront = $('.front-sleeve');
