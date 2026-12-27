@@ -14,52 +14,48 @@
         "d": "1:17"
       },
       {
-        "t": "Call Me James Dean, Not Little Bastard",
-        "d": "4:04"
+        "t": "Saving Laughter For A.D.",
+        "d": "2:32"
       },
       {
         "t": "Callisto",
         "d": "4:36"
       },
       {
-        "t": "Spooked [skit]",
-        "d": "1:49"
-      },
-      {
-        "t": "Mickey Mantle",
-        "d": "3:30"
-      },
-      {
-        "t": "Nothing Worse \"Than Seeing You\"",
-        "d": "3:20"
-      },
-      {
-        "t": "Ultra-Violet",
-        "d": "3:13"
+        "t": "Only Fallen Angels Can Recieve",
+        "d": "3:08"
       },
       {
         "t": "Equality [skit]",
         "d": "1:36"
       },
       {
-        "t": "Only Fallen Angels Can Recieve",
-        "d": "3:08"
-      },
-      {
         "t": "Haitian Fight Song",
         "d": "3:54"
+      },
+      {
+        "t": "Ultra-Violet",
+        "d": "3:13"
+      },
+      {
+        "t": "Mickey Mantle",
+        "d": "3:30"
+      },
+      {
+        "t": "Spark The Philly",
+        "d": "3:16"
       },
       {
         "t": "Crackpot Notions [skit]",
         "d": "0:31"
       },
       {
-        "t": "Saving Laughter For A.D.",
-        "d": "2:32"
+        "t": "Nothing Worse \"Than Seeing You\"",
+        "d": "3:20"
       },
       {
-        "t": "Spark The Philly",
-        "d": "3:16"
+        "t": "Call Me James Dean, Not Little Bastard",
+        "d": "4:04"
       },
       {
         "t": "A New Perspective Redux",
@@ -1388,6 +1384,62 @@
     ]
   },
   {
+    "title": "Bella Boom sings Shoegaze",
+    "url": "https://callmeafriend.bandcamp.com/album/bella-boom-sings-shoegaze",
+    "asset": "assets/bella-boom-sings-shoegaze.jpg",
+    "id": "4134680026",
+    "art_id": 3170836142,
+    "iso": "2026-08-16",
+    "date": "AUG 16, 2026",
+    "about": "Dedicated To Bella Boom and Her Family and Friends.\r\n\r\nvocals by bella boom\r\nbackup vocals by adam leach and bella boom\r\nlyrics by bella boom and adam leach\r\ninstruments by adam leach and bella boom [acoustic guitar]\r\nwritten by adam leach and bella boom\r\nproduced by adam leach and bella boom\r\nmixed and mastered by adam leach",
+    "tracks": [
+      {
+        "t": "b o y",
+        "d": "3:27"
+      },
+      {
+        "t": "New Haven",
+        "d": "6:14"
+      },
+      {
+        "t": "Slipstream \"Communication Failure\"",
+        "d": "5:54"
+      },
+      {
+        "t": "HOWL",
+        "d": "2:53"
+      },
+      {
+        "t": "Time To Blow [feat. adam leach]",
+        "d": "4:49"
+      },
+      {
+        "t": "Falling Apart",
+        "d": "1:41"
+      },
+      {
+        "t": "The Way Of The Future",
+        "d": "5:33"
+      },
+      {
+        "t": "Keanu Reeves \"Call Me A Friend\"",
+        "d": "2:53"
+      },
+      {
+        "t": "Guardian Angel \"By Your Side\"",
+        "d": "5:14"
+      },
+      {
+        "t": "White Noise [feat. adam leach]",
+        "d": "5:27"
+      },
+      {
+        "t": "No Loose Cannon",
+        "d": "2:15"
+      }
+    ]
+  },
+  {
     "title": "One Verse For All",
     "url": "https://callmeafriend.bandcamp.com/album/one-verse-for-all",
     "asset": "assets/one-verse-for-all.jpg",
@@ -1488,6 +1540,54 @@
     ]
   },
   {
+    "title": "Joey",
+    "url": "https://callmeafriend.bandcamp.com/album/joey",
+    "asset": "assets/joey.jpg",
+    "id": "4294772085",
+    "art_id": 1003678138,
+    "iso": "2026-02-05",
+    "date": "FEB 05, 2026",
+    "about": "Dedicated to Lorene\r\n\r\n\r\nsung by adam leach\r\nsongs written by adam leach\r\nall instruments played by adam leach\r\nall lyrics by adam leach\r\nproduced by adam leach\r\nmixed and mastered by adam leach",
+    "tracks": [
+      {
+        "t": "Untitled #3",
+        "d": "3:28"
+      },
+      {
+        "t": "Drug Habit",
+        "d": "2:28"
+      },
+      {
+        "t": "Roseanne",
+        "d": "2:02"
+      },
+      {
+        "t": "Give and Receive",
+        "d": "2:40"
+      },
+      {
+        "t": "She Sun",
+        "d": "3:28"
+      },
+      {
+        "t": "L.A.",
+        "d": "4:26"
+      },
+      {
+        "t": "Medicinal Life",
+        "d": "2:48"
+      },
+      {
+        "t": "Traditional Voodou w/ Lwa",
+        "d": "3:04"
+      },
+      {
+        "t": "Fight Or Flight",
+        "d": "2:33"
+      }
+    ]
+  },
+  {
     "title": "I Can't Read Anymore",
     "url": "https://callmeafriend.bandcamp.com/album/i-cant-read-anymore",
     "asset": "assets/i-cant-read-anymore.jpg",
@@ -1540,50 +1640,46 @@
     ]
   },
   {
-    "title": "Joey",
-    "url": "https://callmeafriend.bandcamp.com/album/joey",
-    "asset": "assets/joey.jpg",
-    "id": "4294772085",
-    "art_id": 1003678138,
-    "iso": "2026-02-05",
-    "date": "FEB 05, 2026",
-    "about": "Dedicated to Lorene\r\n\r\n\r\nsung by adam leach\r\nsongs written by adam leach\r\nall instruments played by adam leach\r\nall lyrics by adam leach\r\nproduced by adam leach\r\nmixed and mastered by adam leach",
+    "title": "On The Edge Of Reason [Live Acoustic Session]",
+    "url": "https://callmeafriend.bandcamp.com/album/on-the-edge-of-reason-live-acoustic-session",
+    "asset": "assets/on-the-edge-of-reason-live-acoustic-session.jpg",
+    "id": "1433072092",
+    "art_id": 3859357496,
+    "iso": "2025-03-24",
+    "date": "MAR 24, 2025",
+    "about": "Dedicated to My Mother and Father\r\n\r\nsung by adam leach\r\nsongs written by adam leach\r\nacoustic guitar played by adam leach\r\nall lyrics by adam leach\r\nproduced by adam leach\r\nmixed and mastered by adam leach",
     "tracks": [
       {
-        "t": "Untitled #3",
-        "d": "3:28"
+        "t": "Sorry To Have Let You Down",
+        "d": "4:14"
       },
       {
-        "t": "Drug Habit",
-        "d": "2:28"
+        "t": "End Orphans",
+        "d": "3:07"
       },
       {
-        "t": "Roseanne",
-        "d": "2:02"
+        "t": "Understand From The Heart",
+        "d": "3:19"
       },
       {
-        "t": "Give and Receive",
-        "d": "2:40"
+        "t": "Source",
+        "d": "3:44"
       },
       {
-        "t": "She Sun",
-        "d": "3:28"
+        "t": "Head In The Clouds",
+        "d": "3:32"
       },
       {
-        "t": "L.A.",
-        "d": "4:26"
+        "t": "Photograph",
+        "d": "3:19"
       },
       {
-        "t": "Medicinal Life",
-        "d": "2:48"
+        "t": "Snow Day Cold Day",
+        "d": "3:12"
       },
       {
-        "t": "Traditional Voodou w/ Lwa",
-        "d": "3:04"
-      },
-      {
-        "t": "Fight Or Flight",
-        "d": "2:33"
+        "t": "I Just Won't Pretend",
+        "d": "2:52"
       }
     ]
   },
@@ -1680,106 +1776,6 @@
       {
         "t": "Byrds",
         "d": "3:45"
-      }
-    ]
-  },
-  {
-    "title": "Bella Boom sings Shoegaze",
-    "url": "https://callmeafriend.bandcamp.com/album/bella-boom-sings-shoegaze",
-    "asset": "assets/bella-boom-sings-shoegaze.jpg",
-    "id": "4134680026",
-    "art_id": 3170836142,
-    "iso": "2026-08-16",
-    "date": "AUG 16, 2026",
-    "about": "Dedicated To Bella Boom and Her Family and Friends.\r\n\r\nvocals by bella boom\r\nbackup vocals by adam leach and bella boom\r\nlyrics by bella boom and adam leach\r\ninstruments by adam leach and bella boom [acoustic guitar]\r\nwritten by adam leach and bella boom\r\nproduced by adam leach and bella boom\r\nmixed and mastered by adam leach",
-    "tracks": [
-      {
-        "t": "b o y",
-        "d": "3:27"
-      },
-      {
-        "t": "New Haven",
-        "d": "6:14"
-      },
-      {
-        "t": "Slipstream \"Communication Failure\"",
-        "d": "5:54"
-      },
-      {
-        "t": "HOWL",
-        "d": "2:53"
-      },
-      {
-        "t": "Time To Blow [feat. adam leach]",
-        "d": "4:49"
-      },
-      {
-        "t": "Falling Apart",
-        "d": "1:41"
-      },
-      {
-        "t": "The Way Of The Future",
-        "d": "5:33"
-      },
-      {
-        "t": "Keanu Reeves \"Call Me A Friend\"",
-        "d": "2:53"
-      },
-      {
-        "t": "Guardian Angel \"By Your Side\"",
-        "d": "5:14"
-      },
-      {
-        "t": "White Noise [feat. adam leach]",
-        "d": "5:27"
-      },
-      {
-        "t": "No Loose Cannon",
-        "d": "2:15"
-      }
-    ]
-  },
-  {
-    "title": "On The Edge Of Reason [Live Acoustic Session]",
-    "url": "https://callmeafriend.bandcamp.com/album/on-the-edge-of-reason-live-acoustic-session",
-    "asset": "assets/on-the-edge-of-reason-live-acoustic-session.jpg",
-    "id": "1433072092",
-    "art_id": 3859357496,
-    "iso": "2025-03-24",
-    "date": "MAR 24, 2025",
-    "about": "Dedicated to My Mother and Father\r\n\r\nsung by adam leach\r\nsongs written by adam leach\r\nacoustic guitar played by adam leach\r\nall lyrics by adam leach\r\nproduced by adam leach\r\nmixed and mastered by adam leach",
-    "tracks": [
-      {
-        "t": "Sorry To Have Let You Down",
-        "d": "4:14"
-      },
-      {
-        "t": "End Orphans",
-        "d": "3:07"
-      },
-      {
-        "t": "Understand From The Heart",
-        "d": "3:19"
-      },
-      {
-        "t": "Source",
-        "d": "3:44"
-      },
-      {
-        "t": "Head In The Clouds",
-        "d": "3:32"
-      },
-      {
-        "t": "Photograph",
-        "d": "3:19"
-      },
-      {
-        "t": "Snow Day Cold Day",
-        "d": "3:12"
-      },
-      {
-        "t": "I Just Won't Pretend",
-        "d": "2:52"
       }
     ]
   }
