@@ -1,12 +1,9 @@
 {
-  "timestamp": "2026-12-27T05:35:26.105086+00:00",
+  "timestamp": "2026-12-27T13:04:34.699810+00:00",
   "total_releases": 27,
   "latest_album": "4 hz",
   "changes": [
-    "NEW ALBUM: 4 hz (https://callmeafriend.bandcamp.com/album/4-hz)",
-    "UPDATED COVER: Preacher",
-    "NEW ALBUM: On The Edge Of Reason [Live Acoustic Session] (https://callmeafriend.bandcamp.com/album/on-the-edge-of-reason-live-acoustic-session)",
-    "REMOVED ALBUMS FROM BANDCAMP: On The Edge Of Reason [Live Acoustic Sessions]",
-    "CATALOG ORDER/COUNT CHANGED: 26 -> 27 albums"
+    "UPDATED TRACKLIST for 4 hz: 13 -> 15 tracks",
+    "UPDATED TRACKLIST for Shangri-La: 14 -> 14 tracks"
   ]
 }
