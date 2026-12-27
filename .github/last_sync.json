@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-26T23:37:54.097867+00:00",
-  "total_releases": 26,
-  "latest_album": "Shangri-La",
+  "timestamp": "2026-12-27T05:35:26.105086+00:00",
+  "total_releases": 27,
+  "latest_album": "4 hz",
   "changes": [
-    "UPDATED COVER: Shangri-La",
-    "UPDATED TRACKLIST for Shangri-La: 16 -> 14 tracks",
-    "NEW ALBUM: Preacher (https://callmeafriend.bandcamp.com/album/preacher)",
-    "REMOVED ALBUMS FROM BANDCAMP: Nonfiction, Attention Getters: Preacher",
-    "CATALOG ORDER/COUNT CHANGED: 27 -> 26 albums"
+    "NEW ALBUM: 4 hz (https://callmeafriend.bandcamp.com/album/4-hz)",
+    "UPDATED COVER: Preacher",
+    "NEW ALBUM: On The Edge Of Reason [Live Acoustic Session] (https://callmeafriend.bandcamp.com/album/on-the-edge-of-reason-live-acoustic-session)",
+    "REMOVED ALBUMS FROM BANDCAMP: On The Edge Of Reason [Live Acoustic Sessions]",
+    "CATALOG ORDER/COUNT CHANGED: 26 -> 27 albums"
   ]
 }

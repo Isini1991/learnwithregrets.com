@@ -1,5 +1,69 @@
 [
   {
+    "title": "4 hz",
+    "url": "https://callmeafriend.bandcamp.com/album/4-hz",
+    "asset": "assets/4-hz.jpg",
+    "id": "1306198294",
+    "art_id": 3641529495,
+    "iso": "2026-12-27",
+    "date": "DEC 27, 2026",
+    "about": "entire album arrives tomorrow at midnight",
+    "tracks": [
+      {
+        "t": "Staff Of Life [intro]",
+        "d": "1:17"
+      },
+      {
+        "t": "Call Me James Dean, Not Little Bastard",
+        "d": "4:04"
+      },
+      {
+        "t": "Callisto",
+        "d": "4:36"
+      },
+      {
+        "t": "Spooked [skit]",
+        "d": "1:49"
+      },
+      {
+        "t": "Mickey Mantle",
+        "d": "3:30"
+      },
+      {
+        "t": "Nothing Worse \"Than Seeing You\"",
+        "d": "3:20"
+      },
+      {
+        "t": "Equality [skit]",
+        "d": "1:36"
+      },
+      {
+        "t": "Only Fallen Angels Can Recieve",
+        "d": "3:08"
+      },
+      {
+        "t": "Haitian Fight Song",
+        "d": "3:54"
+      },
+      {
+        "t": "Crackpot Notions [skit]",
+        "d": "0:31"
+      },
+      {
+        "t": "Saving Laughter For A.D.",
+        "d": "2:32"
+      },
+      {
+        "t": "Spark The Philly",
+        "d": "3:16"
+      },
+      {
+        "t": "Pass The Bone [outro]",
+        "d": "2:01"
+      }
+    ]
+  },
+  {
     "title": "Shangri-La",
     "url": "https://callmeafriend.bandcamp.com/album/shangri-la",
     "asset": "assets/shangri-la.jpg",
@@ -368,7 +432,7 @@
     "url": "https://callmeafriend.bandcamp.com/album/preacher",
     "asset": "assets/preacher.jpg",
     "id": "41174565",
-    "art_id": 2381660930,
+    "art_id": 1645748492,
     "iso": "2026-12-07",
     "date": "DEC 07, 2026",
     "about": "\"I'm With You, Even Though You Don't Know\" \r\nDedicated To Connor Wood",
@@ -1668,11 +1732,11 @@
     ]
   },
   {
-    "title": "On The Edge Of Reason [Live Acoustic Sessions]",
-    "url": "https://callmeafriend.bandcamp.com/album/on-the-edge-of-reason-live-acoustic-sessions",
-    "asset": "assets/on-the-edge-of-reason-live-acoustic-sessions.jpg",
+    "title": "On The Edge Of Reason [Live Acoustic Session]",
+    "url": "https://callmeafriend.bandcamp.com/album/on-the-edge-of-reason-live-acoustic-session",
+    "asset": "assets/on-the-edge-of-reason-live-acoustic-session.jpg",
     "id": "1433072092",
-    "art_id": 2598302924,
+    "art_id": 3859357496,
     "iso": "2025-03-24",
     "date": "MAR 24, 2025",
     "about": "Dedicated to My Mother and Father\r\n\r\nsung by adam leach\r\nsongs written by adam leach\r\nacoustic guitar played by adam leach\r\nall lyrics by adam leach\r\nproduced by adam leach\r\nmixed and mastered by adam leach",
