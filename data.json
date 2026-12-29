@@ -1,10 +1,10 @@
 [
   {
-    "title": "Augurs Part Five: History Of My Rebirth",
-    "url": "https://callmeafriend.bandcamp.com/album/augurs-part-five-history-of-my-rebirth",
-    "asset": "assets/augurs-part-five-history-of-my-rebirth.jpg",
+    "title": "Augurs Part Four: History Of My Rebirth",
+    "url": "https://callmeafriend.bandcamp.com/album/augurs-part-four-history-of-my-rebirth",
+    "asset": "assets/augurs-part-four-history-of-my-rebirth.jpg",
     "id": "2830658718",
-    "art_id": 3536321569,
+    "art_id": 1033038431,
     "iso": "2026-12-29",
     "date": "DEC 29, 2026",
     "about": "dedicated to dusty rescue",
@@ -14,12 +14,8 @@
         "d": "2:25"
       },
       {
-        "t": "Bounce To This Freestyle",
+        "t": "Apollo and Daphne Freestyle",
         "d": "3:24"
-      },
-      {
-        "t": "I Don't Need Holy Water To Recleanse My Self [live]",
-        "d": "2:36"
       },
       {
         "t": "You're Just Another Jakob Fugger",
@@ -34,72 +30,24 @@
         "d": "3:30"
       },
       {
-        "t": "Elizabeth I Freestyle",
+        "t": "Elizabeth I",
         "d": "3:30"
       },
       {
-        "t": "Times Went And Spent On You",
+        "t": "Waiting For Godot",
         "d": "3:21"
       },
       {
-        "t": "Apollo and Daphne",
-        "d": "2:27"
-      }
-    ]
-  },
-  {
-    "title": "Augurs Part Four: Engine Engine No. 9",
-    "url": "https://callmeafriend.bandcamp.com/album/augurs-part-four-engine-engine-no-9",
-    "asset": "assets/augurs-part-four-engine-engine-no-9.jpg",
-    "id": "8277827",
-    "art_id": 1868681357,
-    "iso": "2026-12-29",
-    "date": "DEC 29, 2026",
-    "about": null,
-    "tracks": [
+        "t": "Beautiful Minds",
+        "d": "3:46"
+      },
       {
         "t": "A New Perspective Redux",
         "d": "2:38"
       },
       {
-        "t": "Stargazing On Edibles",
-        "d": "3:16"
-      },
-      {
-        "t": "Bourbon Street",
-        "d": "2:33"
-      },
-      {
         "t": "Call Me James Dean, Not Little Bastard",
         "d": "4:04"
-      },
-      {
-        "t": "Coefficient",
-        "d": "3:49"
-      },
-      {
-        "t": "Lost In Translation",
-        "d": "3:38"
-      },
-      {
-        "t": "Nothing Worse \"Than Seeing You\"",
-        "d": "3:20"
-      },
-      {
-        "t": "Blue Eye Life",
-        "d": "3:00"
-      },
-      {
-        "t": "Last Call",
-        "d": "2:51"
-      },
-      {
-        "t": "Esoteric",
-        "d": "4:00"
-      },
-      {
-        "t": "Pass The Bone [outro]",
-        "d": "2:01"
       }
     ]
   },
