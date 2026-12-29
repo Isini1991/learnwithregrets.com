@@ -1,6 +1,15 @@
 {
-  "timestamp": "2026-12-28T16:30:21.170652+00:00",
-  "total_releases": 26,
+  "timestamp": "2026-12-29T01:48:10.381791+00:00",
+  "total_releases": 24,
   "latest_album": "4 hz",
-  "changes": []
+  "changes": [
+    "UPDATED COVER: Deja View",
+    "UPDATED TRACKLIST for Dedicated To The One Eye Love: 10 -> 18 tracks",
+    "UPDATED COVER: Preacher",
+    "UPDATED TRACKLIST for Preacher: 13 -> 11 tracks",
+    "NEW ALBUM: Chronicles X: I Follow The Number 60 [my future, your future, our future, and the future of mankind's years] (https://callmeafriend.bandcamp.com/album/chronicles-x-i-follow-the-number-60-my-future-your-future-our-future-and-the-future-of-mankinds-years)",
+    "NEW ALBUM: Chronicles IX: Respectable Heads [The Labratory Bedroom Years] (https://callmeafriend.bandcamp.com/album/chronicles-ix-respectable-heads-the-labratory-bedroom-years)",
+    "REMOVED ALBUMS FROM BANDCAMP: Endearment, Chronicles X: Respectable Heads [The Labratory Bedroom Years], Chronicles XI: I Follow The Number 60 [my future, your future, our future, and the future of mankind's years; \"prelude\"], Chronicles IX: Holy Grail In Braille [Jazz, The Study of Languages, and Historical Research Years]",
+    "CATALOG ORDER/COUNT CHANGED: 26 -> 24 albums"
+  ]
 }

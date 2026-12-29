@@ -108,7 +108,7 @@
     "url": "https://callmeafriend.bandcamp.com/album/deja-view",
     "asset": "assets/deja-view.jpg",
     "id": "147610123",
-    "art_id": 2064382972,
+    "art_id": 2417926414,
     "iso": "2026-12-18",
     "date": "DEC 18, 2026",
     "about": "Dedicated To John Coltrane and MF Doom",
@@ -210,32 +210,16 @@
         "d": "3:29"
       },
       {
-        "t": "Resurrected Drunkard [outro]",
+        "t": "Resurrected Drunkard [skit]",
         "d": "2:07"
-      }
-    ]
-  },
-  {
-    "title": "Endearment",
-    "url": "https://callmeafriend.bandcamp.com/album/endearment",
-    "asset": "assets/endearment.jpg",
-    "id": "3842414959",
-    "art_id": 1962676166,
-    "iso": "2026-12-14",
-    "date": "DEC 14, 2026",
-    "about": "dedicated to papa Joe.",
-    "tracks": [
+      },
       {
-        "t": "Salvation Army",
+        "t": "Salvation Army [intermission]",
         "d": "2:12"
       },
       {
-        "t": "Fallen In Love Again, Easy And Strong",
+        "t": "Easy and Strong Feelings",
         "d": "3:20"
-      },
-      {
-        "t": "Say No More",
-        "d": "2:18"
       },
       {
         "t": "Kuldn't Wait For Kuwait",
@@ -250,20 +234,16 @@
         "d": "2:42"
       },
       {
-        "t": "Go Ahead And Try To Kill The Me",
+        "t": "Go Ahead And Try To Kill Thee",
         "d": "2:48"
       },
       {
-        "t": "What Would You Do For Love, and Would You Be There Savior?",
+        "t": "What Would You Do For Love",
         "d": "3:45"
       },
       {
-        "t": "I HEART NEW YORK AND USA",
+        "t": "I Heart New York and USA",
         "d": "3:58"
-      },
-      {
-        "t": "Nirvana [outro]",
-        "d": "2:38"
       }
     ]
   },
@@ -404,7 +384,7 @@
     "url": "https://callmeafriend.bandcamp.com/album/preacher",
     "asset": "assets/preacher.jpg",
     "id": "41174565",
-    "art_id": 1645748492,
+    "art_id": 3869567959,
     "iso": "2026-12-07",
     "date": "DEC 07, 2026",
     "about": "\"I'm With You, Even Though You Don't Know\" \r\nDedicated To Connor Wood",
@@ -426,20 +406,12 @@
         "d": "2:38"
       },
       {
-        "t": "Take A Stand And Believe",
-        "d": "3:06"
-      },
-      {
-        "t": "Science Fiction Is No Longer Fiction",
+        "t": "Vernita Green",
         "d": "2:43"
       },
       {
         "t": "Keep Your Head",
         "d": "3:12"
-      },
-      {
-        "t": "Back To Atlantis After Death",
-        "d": "3:16"
       },
       {
         "t": "Let There Be Light",
@@ -464,9 +436,9 @@
     ]
   },
   {
-    "title": "Chronicles XI: I Follow The Number 60 [my future, your future, our future, and the future of mankind's years; \"prelude\"]",
-    "url": "https://callmeafriend.bandcamp.com/album/chronicles-xi-i-follow-the-number-60-my-future-your-future-our-future-and-the-future-of-mankinds-years-prelude",
-    "asset": "assets/chronicles-xi-i-follow-the-number-60-my-future-your-future-our-future-and-the-future-of-mankinds-years-prelude.jpg",
+    "title": "Chronicles X: I Follow The Number 60 [my future, your future, our future, and the future of mankind's years]",
+    "url": "https://callmeafriend.bandcamp.com/album/chronicles-x-i-follow-the-number-60-my-future-your-future-our-future-and-the-future-of-mankinds-years",
+    "asset": "assets/chronicles-x-i-follow-the-number-60-my-future-your-future-our-future-and-the-future-of-mankinds-years.jpg",
     "id": "2731075579",
     "art_id": 2360082430,
     "iso": "2026-11-30",
@@ -484,10 +456,6 @@
       {
         "t": "Transmuted Into One Another In Life like Sulfur and Hydrogen",
         "d": "2:50"
-      },
-      {
-        "t": "Calculus in the Constellations",
-        "d": "1:59"
       },
       {
         "t": "Water flooding our city, only to be rediscovered and resurfaced 60,000 years later underneath sand",
@@ -532,9 +500,9 @@
     ]
   },
   {
-    "title": "Chronicles X: Respectable Heads [The Labratory Bedroom Years]",
-    "url": "https://callmeafriend.bandcamp.com/album/chronicles-x-respectable-heads-the-labratory-bedroom-years",
-    "asset": "assets/chronicles-x-respectable-heads-the-labratory-bedroom-years.jpg",
+    "title": "Chronicles IX: Respectable Heads [The Labratory Bedroom Years]",
+    "url": "https://callmeafriend.bandcamp.com/album/chronicles-ix-respectable-heads-the-labratory-bedroom-years",
+    "asset": "assets/chronicles-ix-respectable-heads-the-labratory-bedroom-years.jpg",
     "id": "3088171623",
     "art_id": 1906403928,
     "iso": "2026-11-27",
@@ -592,70 +560,6 @@
       {
         "t": "the chronicles end",
         "d": "3:04"
-      }
-    ]
-  },
-  {
-    "title": "Chronicles IX: Holy Grail In Braille [Jazz, The Study of Languages, and Historical Research Years]",
-    "url": "https://callmeafriend.bandcamp.com/album/chronicles-ix-holy-grail-in-braille-jazz-the-study-of-languages-and-historical-research-years",
-    "asset": "assets/chronicles-ix-holy-grail-in-braille-jazz-the-study-of-languages-and-historical-research-years.jpg",
-    "id": "529905995",
-    "art_id": 4157858685,
-    "iso": "2026-11-21",
-    "date": "NOV 21, 2026",
-    "about": null,
-    "tracks": [
-      {
-        "t": "bītki īškun, lā tadaggag ana alākim",
-        "d": "1:43"
-      },
-      {
-        "t": "in the trumpet player's eyes",
-        "d": "4:10"
-      },
-      {
-        "t": "트렌드를 좇느라 저지르는 잘못들",
-        "d": "4:06"
-      },
-      {
-        "t": "in search of the modern crusade",
-        "d": "4:50"
-      },
-      {
-        "t": "evol vernacular",
-        "d": "4:45"
-      },
-      {
-        "t": "el que todo le temía",
-        "d": "5:02"
-      },
-      {
-        "t": "spending your twenties in a sala de psiquiatría [skit]",
-        "d": "1:08"
-      },
-      {
-        "t": "go figure",
-        "d": "4:42"
-      },
-      {
-        "t": "無理心中",
-        "d": "3:10"
-      },
-      {
-        "t": "keep it real & keep it cool",
-        "d": "2:00"
-      },
-      {
-        "t": "ピストル俗語フリースタイル",
-        "d": "2:38"
-      },
-      {
-        "t": "untitled freestyle",
-        "d": "4:11"
-      },
-      {
-        "t": "fāyiq",
-        "d": "2:08"
       }
     ]
   },
