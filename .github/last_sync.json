@@ -1,15 +1,13 @@
 {
-  "timestamp": "2026-12-29T01:48:10.381791+00:00",
-  "total_releases": 24,
-  "latest_album": "4 hz",
+  "timestamp": "2026-12-29T09:26:58.819442+00:00",
+  "total_releases": 25,
+  "latest_album": "Augurs Part Four: Engine Engine No. 9",
   "changes": [
-    "UPDATED COVER: Deja View",
-    "UPDATED TRACKLIST for Dedicated To The One Eye Love: 10 -> 18 tracks",
-    "UPDATED COVER: Preacher",
-    "UPDATED TRACKLIST for Preacher: 13 -> 11 tracks",
-    "NEW ALBUM: Chronicles X: I Follow The Number 60 [my future, your future, our future, and the future of mankind's years] (https://callmeafriend.bandcamp.com/album/chronicles-x-i-follow-the-number-60-my-future-your-future-our-future-and-the-future-of-mankinds-years)",
-    "NEW ALBUM: Chronicles IX: Respectable Heads [The Labratory Bedroom Years] (https://callmeafriend.bandcamp.com/album/chronicles-ix-respectable-heads-the-labratory-bedroom-years)",
-    "REMOVED ALBUMS FROM BANDCAMP: Endearment, Chronicles X: Respectable Heads [The Labratory Bedroom Years], Chronicles XI: I Follow The Number 60 [my future, your future, our future, and the future of mankind's years; \"prelude\"], Chronicles IX: Holy Grail In Braille [Jazz, The Study of Languages, and Historical Research Years]",
-    "CATALOG ORDER/COUNT CHANGED: 26 -> 24 albums"
+    "NEW ALBUM: Augurs Part Four: Engine Engine No. 9 (https://callmeafriend.bandcamp.com/album/augurs-part-four-engine-engine-no-9)",
+    "NEW ALBUM: Augurs Part Three: 4 hz (https://callmeafriend.bandcamp.com/album/augurs-part-three-4-hz)",
+    "NEW ALBUM: Augurs Part Two: Deja View (https://callmeafriend.bandcamp.com/album/augurs-part-two-deja-view)",
+    "NEW ALBUM: Augurs Part One: Preacher (https://callmeafriend.bandcamp.com/album/augurs-part-one-preacher)",
+    "REMOVED ALBUMS FROM BANDCAMP: Deja View, 4 hz, Preacher",
+    "CATALOG ORDER/COUNT CHANGED: 24 -> 25 albums"
   ]
 }

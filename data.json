@@ -1,18 +1,74 @@
 [
   {
-    "title": "4 hz",
-    "url": "https://callmeafriend.bandcamp.com/album/4-hz",
-    "asset": "assets/4-hz.jpg",
+    "title": "Augurs Part Four: Engine Engine No. 9",
+    "url": "https://callmeafriend.bandcamp.com/album/augurs-part-four-engine-engine-no-9",
+    "asset": "assets/augurs-part-four-engine-engine-no-9.jpg",
+    "id": "8277827",
+    "art_id": 1868681357,
+    "iso": "2026-12-29",
+    "date": "DEC 29, 2026",
+    "about": null,
+    "tracks": [
+      {
+        "t": "A New Perspective Redux",
+        "d": "2:38"
+      },
+      {
+        "t": "Stargazing On Edibles",
+        "d": "3:16"
+      },
+      {
+        "t": "Bourbon Street",
+        "d": "2:33"
+      },
+      {
+        "t": "Call Me James Dean, Not Little Bastard",
+        "d": "4:04"
+      },
+      {
+        "t": "Engine Engine No. 9 Redux",
+        "d": "2:28"
+      },
+      {
+        "t": "Coefficient",
+        "d": "3:49"
+      },
+      {
+        "t": "Lost In Translation",
+        "d": "3:38"
+      },
+      {
+        "t": "Nothing Worse \"Than Seeing You\"",
+        "d": "3:20"
+      },
+      {
+        "t": "Blue Eye Life",
+        "d": "3:00"
+      },
+      {
+        "t": "Last Call",
+        "d": "2:51"
+      },
+      {
+        "t": "Esoteric",
+        "d": "4:00"
+      },
+      {
+        "t": "Pass The Bone [outro]",
+        "d": "2:01"
+      }
+    ]
+  },
+  {
+    "title": "Augurs Part Three: 4 hz",
+    "url": "https://callmeafriend.bandcamp.com/album/augurs-part-three-4-hz",
+    "asset": "assets/augurs-part-three-4-hz.jpg",
     "id": "1306198294",
     "art_id": 3641529495,
     "iso": "2026-12-27",
     "date": "DEC 27, 2026",
     "about": "Dedicated To Bailey Moon",
     "tracks": [
-      {
-        "t": "Staff Of Life [intro]",
-        "d": "1:17"
-      },
       {
         "t": "Saving Laughter For A.D.",
         "d": "2:32"
@@ -34,16 +90,8 @@
         "d": "3:08"
       },
       {
-        "t": "Equality [skit]",
-        "d": "1:36"
-      },
-      {
         "t": "Harmonious Peace With Saturn's Titan",
         "d": "3:22"
-      },
-      {
-        "t": "Haitian Fight Song",
-        "d": "3:54"
       },
       {
         "t": "Ultra-Violet",
@@ -58,69 +106,21 @@
         "d": "2:26"
       },
       {
-        "t": "Spark The Philly",
-        "d": "3:16"
-      },
-      {
-        "t": "Crackpot Notions [skit]",
-        "d": "0:31"
-      },
-      {
-        "t": "Lost In Translation",
-        "d": "3:38"
-      },
-      {
-        "t": "Nothing Worse \"Than Seeing You\"",
-        "d": "3:20"
-      },
-      {
         "t": "Daydreaming/When It's Fin [live]",
         "d": "6:15"
-      },
-      {
-        "t": "Call Me James Dean, Not Little Bastard",
-        "d": "4:04"
-      },
-      {
-        "t": "A New Perspective Redux",
-        "d": "2:38"
-      },
-      {
-        "t": "Bourbon Street",
-        "d": "2:33"
-      },
-      {
-        "t": "Last Call",
-        "d": "2:51"
-      },
-      {
-        "t": "Pass The Bone [outro]",
-        "d": "2:01"
-      },
-      {
-        "t": "Blue Eye Life",
-        "d": "3:00"
       }
     ]
   },
   {
-    "title": "Deja View",
-    "url": "https://callmeafriend.bandcamp.com/album/deja-view",
-    "asset": "assets/deja-view.jpg",
+    "title": "Augurs Part Two: Deja View",
+    "url": "https://callmeafriend.bandcamp.com/album/augurs-part-two-deja-view",
+    "asset": "assets/augurs-part-two-deja-view.jpg",
     "id": "147610123",
     "art_id": 2417926414,
     "iso": "2026-12-18",
     "date": "DEC 18, 2026",
     "about": "Dedicated To John Coltrane and MF Doom",
     "tracks": [
-      {
-        "t": "Ketchup [intro]",
-        "d": "1:52"
-      },
-      {
-        "t": "Reopen To This?.. Freestyle",
-        "d": "3:37"
-      },
       {
         "t": "You're Just Another Apple Falling From Your Tree",
         "d": "4:11"
@@ -130,12 +130,12 @@
         "d": "3:00"
       },
       {
-        "t": "Only One Method",
-        "d": "3:32"
-      },
-      {
         "t": "Grandaddy Purple",
         "d": "3:41"
+      },
+      {
+        "t": "Reopen To This?.. Freestyle",
+        "d": "3:37"
       },
       {
         "t": "72 Connections In The Bible",
@@ -150,12 +150,12 @@
         "d": "3:36"
       },
       {
-        "t": "Patchouli Soap Opera",
-        "d": "3:15"
-      },
-      {
         "t": "Get To Know My Ancestors Freestyle",
         "d": "4:11"
+      },
+      {
+        "t": "Patchouli Soap Opera",
+        "d": "3:15"
       },
       {
         "t": "You Ain't Who I Fight For",
@@ -380,19 +380,15 @@
     ]
   },
   {
-    "title": "Preacher",
-    "url": "https://callmeafriend.bandcamp.com/album/preacher",
-    "asset": "assets/preacher.jpg",
+    "title": "Augurs Part One: Preacher",
+    "url": "https://callmeafriend.bandcamp.com/album/augurs-part-one-preacher",
+    "asset": "assets/augurs-part-one-preacher.jpg",
     "id": "41174565",
-    "art_id": 3869567959,
+    "art_id": 2829666867,
     "iso": "2026-12-07",
     "date": "DEC 07, 2026",
     "about": "\"I'm With You, Even Though You Don't Know\" \r\nDedicated To Connor Wood",
     "tracks": [
-      {
-        "t": "I'm A Preacher",
-        "d": "2:41"
-      },
       {
         "t": "A Shining Moon",
         "d": "2:40"
@@ -430,7 +426,7 @@
         "d": "3:43"
       },
       {
-        "t": "I'm A Preacher \"Vol. II\"",
+        "t": "I'm A Preacher",
         "d": "3:14"
       }
     ]
