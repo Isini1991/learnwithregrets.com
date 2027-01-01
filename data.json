@@ -4,34 +4,14 @@
     "url": "https://callmeafriend.bandcamp.com/album/body-and-heart-apart-for-god",
     "asset": "assets/body-and-heart-apart-for-god.jpg",
     "id": "1885926148",
-    "art_id": 1626487230,
+    "art_id": 1084971306,
     "iso": "2027-01-01",
     "date": "JAN 01, 2027",
     "about": null,
     "tracks": [
       {
-        "t": "идиот",
-        "d": "4:49"
-      },
-      {
-        "t": "Bertrand Russell's Ruffians",
-        "d": "3:17"
-      },
-      {
-        "t": "Happy New Years in Seoul",
-        "d": "3:17"
-      },
-      {
-        "t": "Poverty, Chastity, and Obedience",
-        "d": "2:48"
-      },
-      {
         "t": "Half and Half",
         "d": "2:39"
-      },
-      {
-        "t": "Flower and Coffee",
-        "d": "3:16"
       },
       {
         "t": "Pit Of My Stomach",
@@ -42,8 +22,40 @@
         "d": "4:00"
       },
       {
+        "t": "идиот",
+        "d": "4:49"
+      },
+      {
+        "t": "Poverty, Chastity, and Obedience",
+        "d": "2:48"
+      },
+      {
+        "t": "Bertrand Russell's Ruffians",
+        "d": "3:17"
+      },
+      {
         "t": "Untitled #4",
         "d": "3:42"
+      },
+      {
+        "t": "Flower and Coffee",
+        "d": "3:16"
+      },
+      {
+        "t": "Happy New Years in Seoul",
+        "d": "3:17"
+      },
+      {
+        "t": "Beautiful Minds",
+        "d": "3:46"
+      },
+      {
+        "t": "Francois Rabelais' Pantagruelion",
+        "d": "2:51"
+      },
+      {
+        "t": "Daydreamin' [live]",
+        "d": "6:15"
       }
     ]
   },
@@ -70,10 +82,6 @@
         "d": "3:30"
       },
       {
-        "t": "On Cloud Nine Freestyle",
-        "d": "1:58"
-      },
-      {
         "t": "American Catacombs",
         "d": "2:56"
       },
@@ -82,20 +90,16 @@
         "d": "3:13"
       },
       {
-        "t": "François Rabelais' Pantagruelion",
-        "d": "2:51"
-      },
-      {
         "t": "Harmonious Peace With Saturn's Titan",
         "d": "3:22"
       },
       {
-        "t": "Beautiful Minds",
-        "d": "3:46"
-      },
-      {
         "t": "Callisto",
         "d": "4:36"
+      },
+      {
+        "t": "On Cloud Nine Freestyle",
+        "d": "1:58"
       },
       {
         "t": "Call Me James Dean, Not Little Bastard",
@@ -110,16 +114,8 @@
         "d": "4:29"
       },
       {
-        "t": "Elizabeth I Freestyle",
-        "d": "3:30"
-      },
-      {
         "t": "Just Right, Just Life",
         "d": "2:26"
-      },
-      {
-        "t": "Daydreamin'//When It's Fin [live]",
-        "d": "6:15"
       }
     ]
   },
