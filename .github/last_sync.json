@@ -1,6 +1,13 @@
 {
-  "timestamp": "2027-01-01T01:22:23.821305+00:00",
+  "timestamp": "2027-01-01T09:40:54.265194+00:00",
   "total_releases": 25,
-  "latest_album": "Augurs Part Four: History Of My Rebirth",
-  "changes": []
+  "latest_album": "Body and Heart Apart For God",
+  "changes": [
+    "NEW ALBUM: Body and Heart Apart For God (https://callmeafriend.bandcamp.com/album/body-and-heart-apart-for-god)",
+    "NEW ALBUM: History Of My Rebirth (https://callmeafriend.bandcamp.com/album/history-of-my-rebirth)",
+    "NEW ALBUM: Deja View (https://callmeafriend.bandcamp.com/album/deja-view)",
+    "NEW ALBUM: Preacher (https://callmeafriend.bandcamp.com/album/preacher)",
+    "REMOVED ALBUMS FROM BANDCAMP: Augurs Part Four: History Of My Rebirth, Augurs Part One: Preacher, Augurs Part Two: Deja View, Augurs Part Three: 4 hz",
+    "CATALOG ORDER/COUNT CHANGED: 25 -> 25 albums"
+  ]
 }

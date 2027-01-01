@@ -1,13 +1,61 @@
 [
   {
-    "title": "Augurs Part Four: History Of My Rebirth",
-    "url": "https://callmeafriend.bandcamp.com/album/augurs-part-four-history-of-my-rebirth",
-    "asset": "assets/augurs-part-four-history-of-my-rebirth.jpg",
+    "title": "Body and Heart Apart For God",
+    "url": "https://callmeafriend.bandcamp.com/album/body-and-heart-apart-for-god",
+    "asset": "assets/body-and-heart-apart-for-god.jpg",
+    "id": "1885926148",
+    "art_id": 1626487230,
+    "iso": "2027-01-01",
+    "date": "JAN 01, 2027",
+    "about": null,
+    "tracks": [
+      {
+        "t": "идиот",
+        "d": "4:49"
+      },
+      {
+        "t": "Bertrand Russell's Ruffians",
+        "d": "3:17"
+      },
+      {
+        "t": "Happy New Years in Seoul",
+        "d": "3:17"
+      },
+      {
+        "t": "Poverty, Chastity, and Obedience",
+        "d": "2:48"
+      },
+      {
+        "t": "Half and Half",
+        "d": "2:39"
+      },
+      {
+        "t": "Flower and Coffee",
+        "d": "3:16"
+      },
+      {
+        "t": "Pit Of My Stomach",
+        "d": "2:44"
+      },
+      {
+        "t": "John of Rupescissa",
+        "d": "4:00"
+      },
+      {
+        "t": "Untitled #4",
+        "d": "3:42"
+      }
+    ]
+  },
+  {
+    "title": "History Of My Rebirth",
+    "url": "https://callmeafriend.bandcamp.com/album/history-of-my-rebirth",
+    "asset": "assets/history-of-my-rebirth.jpg",
     "id": "2830658718",
-    "art_id": 1033038431,
+    "art_id": 2737659674,
     "iso": "2026-12-29",
     "date": "DEC 29, 2026",
-    "about": "dedicated to dusty reske",
+    "about": "dedicated to bailey moon & dusty reske",
     "tracks": [
       {
         "t": "Diane de Poitiers",
@@ -30,67 +78,39 @@
         "d": "2:56"
       },
       {
+        "t": "Ultra-Violet",
+        "d": "3:13"
+      },
+      {
         "t": "François Rabelais' Pantagruelion",
         "d": "2:51"
-      },
-      {
-        "t": "Call Me James Dean, Not Little Bastard",
-        "d": "4:04"
-      },
-      {
-        "t": "Beautiful Minds",
-        "d": "3:46"
-      },
-      {
-        "t": "Elizabeth I Freestyle",
-        "d": "3:30"
-      },
-      {
-        "t": "A New Perspective Redux",
-        "d": "2:38"
-      }
-    ]
-  },
-  {
-    "title": "Augurs Part Three: 4 hz",
-    "url": "https://callmeafriend.bandcamp.com/album/augurs-part-three-4-hz",
-    "asset": "assets/augurs-part-three-4-hz.jpg",
-    "id": "1306198294",
-    "art_id": 3641529495,
-    "iso": "2026-12-27",
-    "date": "DEC 27, 2026",
-    "about": "Dedicated To Bailey Moon",
-    "tracks": [
-      {
-        "t": "Saving Laughter For A.D.",
-        "d": "2:32"
-      },
-      {
-        "t": "Set To Live Back On Ganymede",
-        "d": "5:17"
-      },
-      {
-        "t": "Callisto",
-        "d": "4:36"
-      },
-      {
-        "t": "Punching The Clock",
-        "d": "4:29"
-      },
-      {
-        "t": "Only Fallen Angels Can Recieve",
-        "d": "3:08"
       },
       {
         "t": "Harmonious Peace With Saturn's Titan",
         "d": "3:22"
       },
       {
-        "t": "Ultra-Violet",
-        "d": "3:13"
+        "t": "Beautiful Minds",
+        "d": "3:46"
       },
       {
-        "t": "Mickey Mantle",
+        "t": "Callisto",
+        "d": "4:36"
+      },
+      {
+        "t": "Call Me James Dean, Not Little Bastard",
+        "d": "4:04"
+      },
+      {
+        "t": "A New Perspective Redux",
+        "d": "2:38"
+      },
+      {
+        "t": "Punching The Clock",
+        "d": "4:29"
+      },
+      {
+        "t": "Elizabeth I Freestyle",
         "d": "3:30"
       },
       {
@@ -98,15 +118,15 @@
         "d": "2:26"
       },
       {
-        "t": "Daydreaming/When It's Fin [live]",
+        "t": "Daydreamin'//When It's Fin [live]",
         "d": "6:15"
       }
     ]
   },
   {
-    "title": "Augurs Part Two: Deja View",
-    "url": "https://callmeafriend.bandcamp.com/album/augurs-part-two-deja-view",
-    "asset": "assets/augurs-part-two-deja-view.jpg",
+    "title": "Deja View",
+    "url": "https://callmeafriend.bandcamp.com/album/deja-view",
+    "asset": "assets/deja-view.jpg",
     "id": "147610123",
     "art_id": 2417926414,
     "iso": "2026-12-18",
@@ -372,9 +392,9 @@
     ]
   },
   {
-    "title": "Augurs Part One: Preacher",
-    "url": "https://callmeafriend.bandcamp.com/album/augurs-part-one-preacher",
-    "asset": "assets/augurs-part-one-preacher.jpg",
+    "title": "Preacher",
+    "url": "https://callmeafriend.bandcamp.com/album/preacher",
+    "asset": "assets/preacher.jpg",
     "id": "41174565",
     "art_id": 2829666867,
     "iso": "2026-12-07",
